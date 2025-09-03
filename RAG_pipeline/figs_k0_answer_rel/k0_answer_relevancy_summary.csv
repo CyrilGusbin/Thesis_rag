@@ -1,0 +1,16 @@
+model,k,label,n,mean_answer_relevancy,metrics_csv
+general,k0,general | k=0 | T0.3_TP0.95_MT250_RP1.0_TH0,5,0.04402317114209135,.\ragas_reports\bench_general_k0__Qwen-Qwen2.5-1.5B-Instruct__NeuML-pubmedbert-base-embeddings__20250815_235018.metrics.csv
+general,k0,general | k=0 | T0.0_TP0.95_MT500_RP1.2_TH1,5,0.03298920387487434,.\ragas_reports\bench_general_k0__Qwen-Qwen2.5-1.5B-Instruct__NeuML-pubmedbert-base-embeddings__20250816_001826.metrics.csv
+general,k0,general | k=0 | T0.1_TP0.95_MT250_RP1.2_TH1,5,0.03113705484509378,.\ragas_reports\bench_general_k0__Qwen-Qwen2.5-1.5B-Instruct__NeuML-pubmedbert-base-embeddings__20250816_000518.metrics.csv
+general,k0,general | k=0 | T0.1_TP0.9_MT250_RP1.2_TH1,5,0.02382880894268702,.\ragas_reports\bench_general_k0__Qwen-Qwen2.5-1.5B-Instruct__NeuML-pubmedbert-base-embeddings__20250815_235943.metrics.csv
+general,k0,general | k=0 | T0.3_TP0.9_MT250_RP1.0_TH0,5,0.0,.\ragas_reports\bench_general_k0__Qwen-Qwen2.5-1.5B-Instruct__NeuML-pubmedbert-base-embeddings__20250815_235431.metrics.csv
+medical,k0,medical | k=0 | T0.3_TP0.95_MT250_RP1.0_TH0,5,0.0729469401141046,.\ragas_reports\bench_medical_k0__Qwen-Qwen2.5-1.5B-Instruct__NeuML-pubmedbert-base-embeddings__20250815_205610.metrics.csv
+medical,k0,medical | k=0 | T0.2_TP0.95_MT500_RP1.0_TH0,5,0.06932600072931902,.\ragas_reports\bench_medical_k0__Qwen-Qwen2.5-1.5B-Instruct__NeuML-pubmedbert-base-embeddings__20250815_211312.metrics.csv
+medical,k0,medical | k=0 | T0.1_TP0.95_MT250_RP1.0_TH0,4,0.062408346381119674,.\ragas_reports\bench_medical_k0__Qwen-Qwen2.5-1.5B-Instruct__NeuML-pubmedbert-base-embeddings__20250815_210357.metrics.csv
+medical,k0,medical | k=0 | T0.0_TP0.95_MT250_RP1.0_TH1,5,0.049246419319934204,.\ragas_reports\bench_medical_k0__Qwen-Qwen2.5-1.5B-Instruct__NeuML-pubmedbert-base-embeddings__20250815_212554.metrics.csv
+medical,k0,medical | k=0 | T0.2_TP0.9_MT250_RP1.0_TH1,5,0.04476646612296812,.\ragas_reports\bench_medical_k0__Qwen-Qwen2.5-1.5B-Instruct__NeuML-pubmedbert-base-embeddings__20250815_204923.metrics.csv
+medical,k0,medical | k=0 | T0.3_TP0.9_MT250_RP1.0_TH1,5,0.04457538066522944,.\ragas_reports\bench_medical_k0__Qwen-Qwen2.5-1.5B-Instruct__NeuML-pubmedbert-base-embeddings__20250815_212043.metrics.csv
+medical,k0,medical | k=0 | T0.1_TP0.95_MT500_RP1.0_TH1,5,0.0440607893772582,.\ragas_reports\bench_medical_k0__Qwen-Qwen2.5-1.5B-Instruct__NeuML-pubmedbert-base-embeddings__20250815_205342.metrics.csv
+medical,k0,medical | k=0 | T0.0_TP0.95_MT250_RP1.0_TH0,5,0.032571684954949484,.\ragas_reports\bench_medical_k0__Qwen-Qwen2.5-1.5B-Instruct__NeuML-pubmedbert-base-embeddings__20250815_212322.metrics.csv
+medical,k0,medical | k=0 | T0.2_TP0.95_MT500_RP1.0_TH1,5,0.020664190559364103,.\ragas_reports\bench_medical_k0__Qwen-Qwen2.5-1.5B-Instruct__NeuML-pubmedbert-base-embeddings__20250815_211546.metrics.csv
+medical,k0,medical | k=0 | T0.1_TP0.9_MT500_RP1.0_TH1,5,0.018004727348192598,.\ragas_reports\bench_medical_k0__Qwen-Qwen2.5-1.5B-Instruct__NeuML-pubmedbert-base-embeddings__20250815_211815.metrics.csv

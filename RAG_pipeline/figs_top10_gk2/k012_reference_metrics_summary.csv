@@ -1,0 +1,2 @@
+category,n_configs,n_rows,mean_bleu,std_bleu,mean_rougel,std_rougel
+general_k2,96,960,2.6467154166666664,0.8774796947597214,16.281545625000003,2.7623077755280567

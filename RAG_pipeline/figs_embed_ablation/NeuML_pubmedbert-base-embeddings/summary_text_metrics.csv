@@ -1,0 +1,5 @@
+embedding,jsonl_path,category,model,k,mean_bleu,mean_rougel,n
+NeuML_pubmedbert-base-embeddings,experiments\emb_ablation\pubmed_vs_mpnet\EMB-NeuML_pubmedbert-base-embeddings\jsonl\bench_general_k1__EMB-NeuML_pubmedbert-base-embeddings.jsonl,unknown/k1,unknown,k1,1.6077679457313419,13.52821361608564,5
+NeuML_pubmedbert-base-embeddings,experiments\emb_ablation\pubmed_vs_mpnet\EMB-NeuML_pubmedbert-base-embeddings\jsonl\bench_medical_k1__EMB-NeuML_pubmedbert-base-embeddings.jsonl,unknown/k1,unknown,k1,2.241685838656812,9.851308112177676,5
+NeuML_pubmedbert-base-embeddings,experiments\emb_ablation\pubmed_vs_mpnet\EMB-NeuML_pubmedbert-base-embeddings\jsonl\bench_general_k2__EMB-NeuML_pubmedbert-base-embeddings.jsonl,unknown/k2,unknown,k2,1.5747836354030877,15.024904672065883,5
+NeuML_pubmedbert-base-embeddings,experiments\emb_ablation\pubmed_vs_mpnet\EMB-NeuML_pubmedbert-base-embeddings\jsonl\bench_medical_k2__EMB-NeuML_pubmedbert-base-embeddings.jsonl,unknown/k2,unknown,k2,2.2312815661537497,10.478924584187741,5

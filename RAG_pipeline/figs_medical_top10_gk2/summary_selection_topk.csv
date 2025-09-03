@@ -1,0 +1,11 @@
+category,label,jsonl_path,rank_score
+medical/k2,medical | k=2 | T0.3_TP0.95_MT500_RP1.0_TH1,grid_outputs\medical\k2\T0.3_TP0.95_MT500_RP1.0_TH1__20250814_171131\ragas_jsonl\bench_medical_k2.jsonl,18.12772
+medical/k2,medical | k=2 | T0.3_TP0.9_MT250_RP1.0_TH0,grid_outputs\medical\k2\T0.3_TP0.9_MT250_RP1.0_TH0__20250814_170335\ragas_jsonl\bench_medical_k2.jsonl,17.28464
+medical/k2,medical | k=2 | T0.1_TP0.9_MT250_RP1.0_TH1,grid_outputs\medical\k2\T0.1_TP0.9_MT250_RP1.0_TH1__20250814_163521\ragas_jsonl\bench_medical_k2.jsonl,15.72974
+medical/k2,medical | k=2 | T0.2_TP0.95_MT500_RP1.2_TH1,grid_outputs\medical\k2\T0.2_TP0.95_MT500_RP1.2_TH1__20250814_170216\ragas_jsonl\bench_medical_k2.jsonl,15.0962
+medical/k2,medical | k=2 | T0.1_TP0.95_MT500_RP1.0_TH0,grid_outputs\medical\k2\T0.1_TP0.95_MT500_RP1.0_TH0__20250814_164958\ragas_jsonl\bench_medical_k2.jsonl,15.02382
+medical/k2,medical | k=2 | T0.2_TP0.9_MT500_RP1.0_TH1,grid_outputs\medical\k2\T0.2_TP0.9_MT500_RP1.0_TH1__20250814_165355\ragas_jsonl\bench_medical_k2.jsonl,14.74216
+medical/k2,medical | k=2 | T0.1_TP0.9_MT500_RP1.0_TH0,grid_outputs\medical\k2\T0.1_TP0.9_MT500_RP1.0_TH0__20250814_164305\ragas_jsonl\bench_medical_k2.jsonl,14.72578
+medical/k2,medical | k=2 | T0.0_TP0.95_MT500_RP1.0_TH0,grid_outputs\medical\k2\T0.0_TP0.95_MT500_RP1.0_TH0__20250814_163324\ragas_jsonl\bench_medical_k2.jsonl,14.37696
+medical/k2,medical | k=2 | T0.0_TP0.95_MT500_RP1.0_TH1,grid_outputs\medical\k2\T0.0_TP0.95_MT500_RP1.0_TH1__20250814_163238\ragas_jsonl\bench_medical_k2.jsonl,14.37696
+medical/k2,medical | k=2 | T0.0_TP0.9_MT500_RP1.0_TH0,grid_outputs\medical\k2\T0.0_TP0.9_MT500_RP1.0_TH0__20250814_162756\ragas_jsonl\bench_medical_k2.jsonl,14.37696

@@ -1,0 +1,11 @@
+bucket,rank,model_label,k,avg_rougeL,avg_bleu,n,run_dir,jsonl_path,source,__category
+general_k2,1,general,2,23.06648,5.16436,5,grid_outputs\general\k2\T0.3_TP0.9_MT250_RP1.0_TH0__20250814_201825,grid_outputs\general\k2\T0.3_TP0.9_MT250_RP1.0_TH0__20250814_201825\ragas_jsonl\bench_general_k2.jsonl,csv,general/k2
+general_k2,2,general,2,22.6948,4.10528,5,grid_outputs\general\k2\T0.3_TP0.95_MT250_RP1.0_TH1__20250814_202757,grid_outputs\general\k2\T0.3_TP0.95_MT250_RP1.0_TH1__20250814_202757\ragas_jsonl\bench_general_k2.jsonl,csv,general/k2
+general_k2,3,general,2,22.07406,4.6493,5,grid_outputs\general\k2\T0.3_TP0.9_MT500_RP1.0_TH0__20250814_202331,grid_outputs\general\k2\T0.3_TP0.9_MT500_RP1.0_TH0__20250814_202331\ragas_jsonl\bench_general_k2.jsonl,csv,general/k2
+general_k2,4,general,2,21.72862,3.5129,5,grid_outputs\general\k2\T0.2_TP0.95_MT250_RP1.0_TH1__20250814_200509,grid_outputs\general\k2\T0.2_TP0.95_MT250_RP1.0_TH1__20250814_200509\ragas_jsonl\bench_general_k2.jsonl,csv,general/k2
+general_k2,5,general,2,21.48334,4.22282,5,grid_outputs\general\k2\T0.3_TP0.9_MT250_RP1.0_TH1__20250814_201738,grid_outputs\general\k2\T0.3_TP0.9_MT250_RP1.0_TH1__20250814_201738\ragas_jsonl\bench_general_k2.jsonl,csv,general/k2
+general_k2,6,general,2,21.25438,3.18956,5,grid_outputs\general\k2\T0.3_TP0.9_MT500_RP1.0_TH1__20250814_202235,grid_outputs\general\k2\T0.3_TP0.9_MT500_RP1.0_TH1__20250814_202235\ragas_jsonl\bench_general_k2.jsonl,csv,general/k2
+general_k2,7,general,2,20.51156,3.90488,5,grid_outputs\general\k2\T0.2_TP0.9_MT500_RP1.0_TH0__20250814_200013,grid_outputs\general\k2\T0.2_TP0.9_MT500_RP1.0_TH0__20250814_200013\ragas_jsonl\bench_general_k2.jsonl,csv,general/k2
+general_k2,8,general,2,20.15452,3.6604,5,grid_outputs\general\k2\T0.2_TP0.95_MT500_RP1.0_TH1__20250814_201050,grid_outputs\general\k2\T0.2_TP0.95_MT500_RP1.0_TH1__20250814_201050\ragas_jsonl\bench_general_k2.jsonl,csv,general/k2
+general_k2,9,general,2,20.1032,3.41504,5,grid_outputs\general\k2\T0.1_TP0.9_MT500_RP1.1_TH1__20250814_193634,grid_outputs\general\k2\T0.1_TP0.9_MT500_RP1.1_TH1__20250814_193634\ragas_jsonl\bench_general_k2.jsonl,csv,general/k2
+general_k2,10,general,2,19.82256,3.98416,5,grid_outputs\general\k2\T0.0_TP0.95_MT250_RP1.0_TH0__20250814_190142,grid_outputs\general\k2\T0.0_TP0.95_MT250_RP1.0_TH0__20250814_190142\ragas_jsonl\bench_general_k2.jsonl,csv,general/k2

@@ -1,0 +1,11 @@
+category,label,jsonl_path,rank_score
+general/k1,general | k=1 | T0.2_TP0.9_MT250_RP1.1_TH0,grid_outputs\general\k1\T0.2_TP0.9_MT250_RP1.1_TH0__20250814_180554\ragas_jsonl\bench_general_k1.jsonl,21.95492
+general/k1,general | k=1 | T0.3_TP0.9_MT250_RP1.1_TH0,grid_outputs\general\k1\T0.3_TP0.9_MT250_RP1.1_TH0__20250814_183103\ragas_jsonl\bench_general_k1.jsonl,21.7622
+general/k1,general | k=1 | T0.3_TP0.95_MT500_RP1.0_TH0,grid_outputs\general\k1\T0.3_TP0.95_MT500_RP1.0_TH0__20250814_184420\ragas_jsonl\bench_general_k1.jsonl,20.88482
+general/k1,general | k=1 | T0.3_TP0.95_MT500_RP1.0_TH1,grid_outputs\general\k1\T0.3_TP0.95_MT500_RP1.0_TH1__20250814_184328\ragas_jsonl\bench_general_k1.jsonl,20.8791
+general/k1,general | k=1 | T0.2_TP0.95_MT250_RP1.0_TH0,grid_outputs\general\k1\T0.2_TP0.95_MT250_RP1.0_TH0__20250814_181746\ragas_jsonl\bench_general_k1.jsonl,19.56216
+general/k1,general | k=1 | T0.3_TP0.95_MT500_RP1.1_TH0,grid_outputs\general\k1\T0.3_TP0.95_MT500_RP1.1_TH0__20250814_184559\ragas_jsonl\bench_general_k1.jsonl,19.18522
+general/k1,general | k=1 | T0.3_TP0.9_MT500_RP1.1_TH0,grid_outputs\general\k1\T0.3_TP0.9_MT500_RP1.1_TH0__20250814_183605\ragas_jsonl\bench_general_k1.jsonl,19.06762
+general/k1,general | k=1 | T0.3_TP0.95_MT500_RP1.1_TH1,grid_outputs\general\k1\T0.3_TP0.95_MT500_RP1.1_TH1__20250814_184512\ragas_jsonl\bench_general_k1.jsonl,18.95896
+general/k1,general | k=1 | T0.3_TP0.9_MT250_RP1.0_TH1,grid_outputs\general\k1\T0.3_TP0.9_MT250_RP1.0_TH1__20250814_182833\ragas_jsonl\bench_general_k1.jsonl,18.33648
+general/k1,general | k=1 | T0.2_TP0.9_MT500_RP1.0_TH1,grid_outputs\general\k1\T0.2_TP0.9_MT500_RP1.0_TH1__20250814_180826\ragas_jsonl\bench_general_k1.jsonl,18.2214

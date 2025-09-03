@@ -1,0 +1,2 @@
+category,n_configs,n_rows,mean_bleu,std_bleu,mean_rougel,std_rougel
+medical_k2,96,960,1.7695885416666668,0.6652922902129547,11.086368958333333,2.3553028018537145
